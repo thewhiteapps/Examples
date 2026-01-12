@@ -1,3 +1,66 @@
+# Tracking Flow & Interaction Mechanics
+
+To ensure application security and full transparency of statistics, each performer goes through a strictly regulated interaction cycle with the app. The system tracks every stage — from the initial app install in the store to repeated launches over time.
+
+---
+
+## 1. Organic Install (Search & Install)
+
+The first stage is designed to improve the app’s ranking for target keywords in store search results.
+
+**Search**  
+The freelancer enters a specified keyword or the full app name directly into the App Store or Google Play search bar.
+
+**Target Action**  
+The user installs the app and maintains an active session for several minutes (or longer — up to an hour or more if the app genuinely engages the freelancer).  
+This is required so store algorithms register high-quality user interaction rather than a “blank” install.
+
+---
+
+## 2. Ratings & Reviews (Optional)
+
+After successfully exploring the product, the performer helps build a positive public image of the app.
+
+**Rating**  
+Submitting a star rating.
+
+**Review Text**  
+Writing a detailed review that passes store moderation and increases install conversion for future organic users.
+
+---
+
+## 3. Repeat Opens (Retention)
+
+On Day 2 and subsequent retention days, the system switches to precise tracking.
+
+**Smart Link**  
+The freelancer opens a dedicated tracking link.  
+At this stage, the system collects metadata for internal analytics (IP address, device, geo).
+
+**Deep Link**  
+Once the click is registered in our system, the user is automatically redirected into the app via a deep link using a unique identifier.
+
+**Payload (Data)**  
+The identifier contains encrypted information:
+- App ID and Freelancer ID  
+- Sequential open number (Day 1, Day 2, etc.)
+
+---
+
+## 4. Feedback & Verification (Postback System)
+
+The final stage ensures real-time quality control.
+
+**ID Capture**  
+Your app reads the unique identifier when the user enters via the deep link.
+
+**Server-to-Server Postback**  
+The app sends a postback request to our server confirming a successful app open.
+
+**Automatic Reconciliation**  
+The system matches the received data and automatically credits task completion in the freelancer’s personal dashboard.
+
+
 # Deep Link Integration Guide
 
 > Handle `myapp://open?id=GUID` deep links with automatic fallback support.
